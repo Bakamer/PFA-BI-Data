@@ -1,0 +1,30 @@
+# ===========================================================
+# Dépendances du projet PFA - Analyse d'avis clients
+# Python 3.13 - installer avec : pip install -r requirements.txt
+# ===========================================================
+
+# --- Manipulation de données ---
+pandas
+pyarrow            # lecture des fichiers parquet (dataset HuggingFace)
+
+# --- Collecte du dataset ---
+datasets           # téléchargement du Multilingual Amazon Reviews Corpus
+huggingface-hub
+
+# --- NLP / Machine Learning ---
+spacy              # traitement linguistique (FR : fr_core_news_md, EN : en_core_web_md)
+nltk               # outils NLP complémentaires (stopwords, tokenisation)
+scikit-learn       # ML classique + métriques
+bertopic           # extraction de thèmes (topic modeling)
+sentence-transformers   # embeddings utilisés par BERTopic
+transformers       # modèle de sentiment multilingue (BERT)
+torch              # backend des modèles transformers
+langdetect         # détection de langue (sécurité si la langue est inconnue)
+
+# --- Data Warehouse PostgreSQL ---
+SQLAlchemy         # connexion + chargement des tables
+psycopg2-binary    # driver PostgreSQL
+python-dotenv      # lecture des identifiants DB depuis un fichier .env
+
+# --- Confort ---
+tqdm               # barres de progression

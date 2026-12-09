@@ -1,0 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== Données (ne pas versionner les gros fichiers) =====
+# On garde la structure des dossiers (.gitkeep) mais pas les données
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ===== Secrets =====
+.env
+
+# ===== Rapports Power BI (peuvent embarquer des données) =====
+*.pbix
+
+# ===== Config locale Claude Code =====
+.claude/
+
+# ===== Modèles téléchargés / caches =====
+*.bin
+*.pt
+.cache/
+
+# ===== Système =====
+.DS_Store
+Thumbs.db
+
+# Corps intermediaire du rapport (regenere par construire_rapport.py)
+reports/_corps_rapport.docx
+
+# Aperçus temporaires des slides
+reports/_preview_slides/
